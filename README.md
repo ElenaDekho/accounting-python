@@ -13,25 +13,31 @@
 
 1. Клонируйте репозиторий (или распакуйте архив).
 2. Перейдите в папку проекта.
-3. Установите зависимости:
+3. Установите зависимости: 
 
-```bash
-pip install -r requirements.txt
+bash
+pip install -r reqiurements.txt 
 
 ## Запуск
 
-```bash
+bash
 python main.py
 
 или
 
-```bash
+bash
 python dirty_main.py
+
 
 ## Используемые пакеты
 
-art — ASCII-арт в консоли
-colorama — цветной вывод в терминале 
+- art — ASCII-арт в консоли
+- colorama — цветной вывод в терминале 
+
+
+
+
+
 
 
 
